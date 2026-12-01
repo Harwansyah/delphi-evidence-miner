@@ -1,0 +1,97 @@
+[
+  {
+    "address": "0xbb2666746de61bb1b119398f4db48a53d64e20cd",
+    "question": "Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST?",
+    "category": "local_language",
+    "categoryLabel": "Local-language sources",
+    "yesOdds": 0.666264,
+    "noOdds": 0.333736,
+    "closesAt": "2026-12-02T14:59:00.000Z",
+    "evidenceCutoffAt": "2026-12-01T14:59:00.000Z",
+    "hoursToCutoff": 6,
+    "judgementPotLeftUsd": 12.93,
+    "submissionsUsed": 0,
+    "delphiUrl": "https://delphi.fyi/market/b3839b24-9d89-478a-b9f8-82a3cef3f190",
+    "dataSources": [
+      "https://www.yna.co.kr",
+      "https://koreajoongangdaily.joins.com"
+    ],
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if the Korean National Assembly passes the 2027 fiscal year budget bill in a plenary vote strictly after 2026-11-24T09:07:59Z and at or before 2026-12-02T14:59:00Z (i.e., by Dec 2, 2026 23:59 KST).\n- \"No\": Wins if no such plenary vote approving the 2027 budget bill occurs strictly after 2026-11-24T09:07:59Z and at or before 2026-12-02T14:59:00Z."
+  },
+  {
+    "address": "0x48c2f4d761be00f8d9342a7de34d54673c506631",
+    "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+    "category": "official_statistics",
+    "categoryLabel": "Official statistics",
+    "yesOdds": 0.674138,
+    "noOdds": 0.325862,
+    "closesAt": "2026-12-03T05:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T05:00:00.000Z",
+    "hoursToCutoff": 20.1,
+    "judgementPotLeftUsd": 18.07,
+    "submissionsUsed": 0,
+    "delphiUrl": "https://delphi.fyi/market/19257fb7-bb6b-4429-8026-ac62721d2fbc",
+    "dataSources": [
+      "https://veriportali.tuik.gov.tr/en/",
+      "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+    ],
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes, 30.00% or higher\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is 30.00% or higher.\n- \"No, below 30.00%\": Wins if TurkStat's official November 2026 annual CPI inflation figure, published strictly after 2026-11-24T09:08:08.483Z and at or before 2026-12-03T13:00:00.000Z, is strictly below 30.00%.\n\nClarifications:\n- The figure used is TurkStat's official year-over-year (annual) CPI change for November 2026, as released in TurkStat's Consumer Price Index press release on or around December 3, 2026."
+  },
+  {
+    "address": "0x1caa8ede6a19d50c0984e0b6101ee1cf1be7035d",
+    "question": "Will the Rhine water level at Kaub (WSV Pegelonline, W) be above 115 cm at 12:00 UTC on Dec 3, 2026?",
+    "category": "weather_energy_crops",
+    "categoryLabel": "Weather, energy and crops",
+    "yesOdds": 0.569201,
+    "noOdds": 0.430799,
+    "closesAt": "2026-12-03T08:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+    "hoursToCutoff": 27.1,
+    "judgementPotLeftUsd": 14.43,
+    "submissionsUsed": 0,
+    "delphiUrl": "https://delphi.fyi/market/343ffcc3-98e7-43d3-b872-3bf4e40ab379",
+    "dataSources": [
+      "https://pegelonline.wsv.de/gast/pegelinformationen?gewaesser=RHEIN&pegel=KAUB",
+      "https://pegelonline.wsv.de/webservices/rest-api/v2/stations/1d26e504-7f9e-480a-b52c-5932be6549ab/W/measurements.json"
+    ],
+    "resolutionCriteria": "Resolution criteria:\n- \"Above 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value strictly greater than 115 cm at 12:00 UTC on 2026-12-03.\n- \"At or below 115 cm\": Wins if the WSV PEGELONLINE water level reading (parameter W) for the Rhine gauge at Kaub (station number 25700100, UUID 1d26e504-7f9e-480a-b52c-5932be6549ab) strictly after 2026-11-27T16:03:55Z and at or before 2026-12-03T16:00:00Z records a value of 115 cm or less at 12:00 UTC on 2026-12-03.\n\nClarifications:\n- The measurement used is the official raw water-level value (W, in cm) published by PEGELONLINE for the Kaub gauge at exactly 12:00 UTC on 2026-12-03; if that exact timestamp is unavailable, the closest available reading within ±15 minutes of 12:00 UTC on that date is used."
+  },
+  {
+    "address": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+    "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+    "category": "releases_standards",
+    "categoryLabel": "Releases and standards",
+    "yesOdds": 0.301945,
+    "noOdds": 0.698055,
+    "closesAt": "2026-12-03T12:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+    "hoursToCutoff": 27.1,
+    "judgementPotLeftUsd": 12.02,
+    "submissionsUsed": 0,
+    "delphiUrl": "https://delphi.fyi/market/95e72375-8fc1-4f02-af8a-d0172cd5f176",
+    "dataSources": [
+      "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/"
+    ],
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if at least one IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n- \"No\": Wins if no IESG member records a DISCUSS ballot position on draft-ietf-mpls-mna-ioam in the IETF Datatracker strictly after 2026-11-24T09:08:32.526Z and at or before 2026-12-03T20:00:00Z.\n\nClarifications:\n- A \"DISCUSS\" position is the formal IESG ballot position type labelled \"Discuss\" as displayed on the document's ballot page in the IETF Datatracker; a Discuss comment posted without a formal Discuss position does not qualify."
+  },
+  {
+    "address": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+    "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+    "category": "niche_communities",
+    "categoryLabel": "Niche communities",
+    "yesOdds": 0.675224,
+    "noOdds": 0.324776,
+    "closesAt": "2026-12-03T13:00:00.000Z",
+    "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
+    "hoursToCutoff": 28.1,
+    "judgementPotLeftUsd": 12.6,
+    "submissionsUsed": 0,
+    "delphiUrl": "https://delphi.fyi/market/504e6681-752b-4f09-9893-b6a8db54332e",
+    "dataSources": [
+      "https://worldchampionship.fide.com/",
+      "https://www.chess.com/events/2026-fide-chess-world-championship/games",
+      "https://www.fide.com/"
+    ],
+    "resolutionCriteria": "Resolution criteria:\n- \"Yes\": Wins if Sindarov's cumulative score is strictly greater than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n- \"No\": Wins if Sindarov's cumulative score is equal to or less than Gukesh's cumulative score in the 2026 FIDE World Championship after Game 8 has been completed, with Game 8 completed strictly after 2026-11-24T09:09:06.017Z and the result confirmed at or before 2026-12-04T03:00:00.000Z.\n\nClarifications:\n- Cumulative score is calculated using standard FIDE match scoring: 1 point for a win, 0.5 points for a draw, and 0 points for a loss, summed across all games from Game 1 through Game 8 inclusive.\n\nCorrected Nov 26, 2026: the end of the settlement window was moved from 2026-12-03T21:00:00.000Z to 2026-12-04T03:00:00.000Z so that it covers the time the official result is published. The on-chain metadata keeps the original text."
+  }
+]
